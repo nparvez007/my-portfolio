@@ -53,7 +53,7 @@ A modern and responsive barber shop website designed to showcase services and pr
 
 **Technologies:** HTML5, CSS3, JavaScript
 
-![Barber Shop Website](images/BarberShop-homePage.jpeg)
+![Barber Shop Website](images/Barber-home-page.jpg)
 
 **Live Demo:** [Visit Barber Shop Website](https://nparvez007.github.io/BarberShop/)
 
