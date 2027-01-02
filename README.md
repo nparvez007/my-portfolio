@@ -43,13 +43,19 @@ A responsive tea house website built using HTML and CSS. This project helped me 
 
 **Technologies:** HTML5, CSS3
 
+![Tea House Website](images/TeaHouse-homePage.jpeg)
+
+**Live Demo:** [Visit Tea House Website](YOUR_TEA_HOUSE_LIVE_URL)
+
 ### 2. Barber Shop Website
 
-A modern barber shop website designed to showcase services and practice clean, professional, and responsive website layouts.
+A modern and responsive barber shop website designed to showcase services and practice professional web design.
 
 **Technologies:** HTML5, CSS3, JavaScript
 
----
+![Barber Shop Website](images/BarberShop-homePage.jpeg)
+
+**Live Demo:** [Visit Barber Shop Website](https://nparvez007.github.io/BarberShop/)
 
 ## 📂 Project Structure
 
